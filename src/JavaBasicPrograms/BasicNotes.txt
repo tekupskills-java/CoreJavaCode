@@ -1,0 +1,99 @@
+class
+what is class in  Java?
+==> blue print of an Object
+==> class is a collection of methods and/or variables
+
+
+why we need class in Java?
+==> we need class to create methods, variables and objects
+==> class is like base of Java, without which we can not create objects, methods and variables
+
+
+syntax
+==> rules of programming language
+
+
+object
+
+what is an Object?
+==> instance of a class
+==> real world entity having properties(variables/data member) and behaviour(method/function)
+
+why  we need objects in Java?
+
+
+
+methods
+what are methods
+=> block of code used to perform specific task
+=> or implement some logic
+
+
+
+variables
+what are variables in Java?
+=> to store value we use variables
+=>
+
+data types
+what are data types in Java?
+
+
+why we need them?
+
+
+keywords
+===>  are predefined and reserved words in Java
+==> 5 keywords and their purpose
+
+what are keywords in Java?
+
+
+what is purpose of keywords in Java?
+
+
+
+
+operators
+
+
+
+access modifiers
+
+
+
+
+compiler
+
+
+
+interpreter
+
+
+
+JDK JRE JVM
+
+
+
+flow control statements
+
+
+what is package in Java?
+
+
+naming conventions
+
+
+
+
+
+package
+
+
+hall
+bedroom
+kitchen
+
+
+
+

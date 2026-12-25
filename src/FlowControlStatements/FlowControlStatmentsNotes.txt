@@ -1,0 +1,34 @@
+
+purpose of flow control statements?
+it will decide whether to execute certain code or not
+
+1) if
+2) if else
+3) if else ladder
+4) switch
+
+
+
+exams are done, we are waiting for result
+
+marks < 35            ==> fail
+marks > 35            ==> pass
+marks > 35 && < 50    ==> second class
+marks > 50 && < 60    ==> higher second
+marks > 60 && < 75    ==> first class
+marks > 75 && < 90    ==> first class with distinction
+marks > 90 && < 100   ==> merit
+
+120
+
+
+we went to shop to buy shirt,
+tell me size number
+
+28 ==> extra small
+30 ==> small
+32 ==> medium
+34 ==> Large
+36 ==> extra large
+
+

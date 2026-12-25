@@ -1,0 +1,19 @@
+class Indian{
+
+    String name;
+    int age;
+    long aadharCard;
+    String panCard;
+
+    //action perform
+    void eat(){
+        sout("Indians use hand to to eat something ");
+    }
+
+    void driving(){
+
+    }
+
+
+
+}

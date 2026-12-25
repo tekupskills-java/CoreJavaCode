@@ -1,0 +1,122 @@
+1. Chained && and || with Mixed Side Effects
+
+java
+public class Complex1 {
+    public static void main(String[] args) {
+        int a = 1, b = 2, c = 3;
+        boolean res = (++a == 2) && (++b == 2) || (++c == 4) && (++a == 3); //true && false || true && true
+        System.out.println(res + " | a=" + a + ", b=" + b + ", c=" + c);
+    }
+}
+Use code with caution.
+* Output:
+
+2. Wrapper Boolean Unboxing NullPointerException Trap
+
+java
+public class Complex2 {
+    public static void main(String[] args) {
+        Boolean flag1 = true;
+        Boolean flag2 = null;
+        try {
+            boolean res = flag1 && flag2;
+            System.out.println("Result: " + res);
+        } catch (NullPointerException e) {
+            System.out.println("NPE caught during unboxing!");
+        }
+    }
+}
+Use code with caution.
+* Output:
+
+3. Logical Operators Inside a Nested Ternary Expression
+
+java
+public class Complex3 {
+    public static void main(String[] args) {
+        int x = 10, y = 20;
+        String outcome = (x > 5 && y < 15) ? "Case 1"
+                       : (x == 10 || ++y > 20) ? (y == 20 ? "Case 2A" : "Case 2B")
+                       : "Case 3";
+        System.out.println(outcome + " | y=" + y);
+    }
+}
+Use code with caution.
+* Output:
+
+4. Bitwise & vs. Logical && Precedence Puzzle
+
+java
+public class Complex4 {
+    public static void main(String[] args) {
+        int a = 0;
+        // '&' has higher precedence than '&&' and '||'
+        boolean res = (a++ == 1) && (a++ == 1) & (a++ == 2) || (a++ == 1);
+        System.out.println(res + " | a=" + a);
+    }
+}
+Use code with caution.
+* Output:
+
+5. Lambda Evaluation & Deferred Short-Circuiting
+
+java
+import java.util.function.BooleanSupplier;
+
+public class Complex5 {
+    public static void main(String[] args) {
+        int[] count = {0};
+        BooleanSupplier step1 = () -> { count[0]++; return false; };
+        BooleanSupplier step2 = () -> { count[0]++; return true; };
+
+        boolean res = step1.getAsBoolean() && step2.getAsBoolean() || step2.getAsBoolean();
+        System.out.println("res=" + res + ", calls=" + count[0]);
+    }
+}
+Use code with caution.
+* Output:
+
+6. Multi-Level Negation & XOR (^) Parity Check
+
+java
+public class Complex6 {
+    public static void main(String[] args) {
+        boolean a = true, b = false, c = true;
+        boolean res = !(a ^ b) ^ !(b ^ c);
+        System.out.println("res: " + res);
+    }
+}
+Use code with caution.
+* Output: res:
+
+7. Compound Assignment (&=) with Method Side Effects
+
+java
+public class Complex7 {
+    static boolean update(int[] arr, boolean val) {
+        arr[0] += 5;
+        return val;
+    }
+
+    public static void main(String[] args) {
+        int[] score = {10};
+        boolean passed = false;
+        // '&=' does NOT short-circuit even though 'passed' is already false
+        passed &= update(score, true);
+        System.out.println("passed=" + passed + ", score=" + score[0]);
+    }
+}
+Use code with caution.
+* Output:
+
+8. Operator Precedence: Relational, Equality, Bitwise, and Logical
+
+java
+public class Complex8 {
+    public static void main(String[] args) {
+        int x = 3, y = 4, z = 5;
+        // Order: '+' -> '<' -> '==' -> '^' -> '&&' -> '||'
+        boolean res = x + y < z || x == 3 ^ y > z && z != 5;
+        System.out.println("res: " + res);
+    }
+}

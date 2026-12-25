@@ -1,0 +1,25 @@
+casting in java?
+
+int ==> double
+
+int  ===> byte
+
+byte => short => int => long => float => double
+byte → short → int → long → float → double
+
+narrowing?
+when a variable of larger data type is converted into smaller data type
+
+
+widening?
+when we convert variable of smaller data type into larger data type
+
+
+
+buckets
+1 litre
+2 litre
+3 litre
+5 litre
+10 litre
+
