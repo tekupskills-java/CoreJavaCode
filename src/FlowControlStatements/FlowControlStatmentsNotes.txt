@@ -32,3 +32,9 @@ tell me size number
 36 ==> extra large
 
 
+dal-rice   spoon
+maggie     fork
+
+spoon
+fork
+
